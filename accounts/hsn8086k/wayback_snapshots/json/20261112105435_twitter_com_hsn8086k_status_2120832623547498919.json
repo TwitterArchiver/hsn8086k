@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1842504398850928640",
+    "conversation_id": "2120664162619830550",
+    "created_at": "2026-11-12T10:54:35.000Z",
+    "display_text_range": [
+      12,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T11:54:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120832623547498919"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1220374175728095232",
+          "start": 0,
+          "username": "yaoyao_moe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120832623547498919",
+    "in_reply_to_user_id": "1220374175728095232",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120797812283854898",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yaoyao_moe 反正我的意思是, 没有这么多理论"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1842504398850928640",
+        "conversation_id": "2120664162619830550",
+        "created_at": "2026-11-12T10:54:35.000Z",
+        "display_text_range": [
+          12,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:54:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120832623547498919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1220374175728095232",
+              "start": 0,
+              "username": "yaoyao_moe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120832623547498919",
+        "in_reply_to_user_id": "1220374175728095232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120797812283854898",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yaoyao_moe 反正我的意思是, 没有这么多理论"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1220374175728095232",
+        "conversation_id": "2120664162619830550",
+        "created_at": "2026-11-12T08:36:15.000Z",
+        "display_text_range": [
+          10,
+          164
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:36:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120797812283854898"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1842504398850928640",
+              "start": 0,
+              "username": "hsn8086k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120797812283854898",
+        "in_reply_to_user_id": "1842504398850928640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120792031161459018",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hsn8086k shuo / shui 并不是因为这个原因 （参考zhihu的回答）\n荨麻疹 的 荨 是和这个原因相关\n而我回复中说过我认为应该在模糊音/另外增加开关，和模糊音一样不应该默认开启，因为 lü/lu以及nü/nu是完全不一样的，因此是需要开关来避免歧义的。而ue/ve由于不存在歧义，因此很多输入法会自动兼容。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-05T09:57:44.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Tokyo, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.69171,
+                  35.6895
+                ],
+                "type": "Point"
+              },
+              "locality": "Tokyo",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": "NullPointerException",
+        "id": "1842504398850928640",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2120832623547498919",
+        "name": "hsn今天吃什么",
+        "pinned_tweet_id": "1896570405504369088",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020950332801785857/WwJ3oHpC_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2431,
+          "following_count": 293,
+          "like_count": 12561,
+          "listed_count": 9,
+          "media_count": 282,
+          "tweet_count": 3108
+        },
+        "url": "",
+        "username": "hsn8086k",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-23T15:54:19.000Z",
+        "description": "奇怪的人类你在看什么？ / 我不正常，你害怕点！\n인간아, 뭘 보고있어? / 나 좀 이상해. 무서워해!\nHey, homo sapiens… what are you looking for? / Be scared, I’m weird.",
+        "id": "1220374175728095232",
+        "is_identity_verified": false,
+        "location": "NGC6357",
+        "most_recent_tweet_id": "2120797812283854898",
+        "name": "yaoyao",
+        "pinned_tweet_id": "2062128443970777440",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1796393602387714048/Q9ECPBMx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 825,
+          "like_count": 5118,
+          "listed_count": 0,
+          "media_count": 267,
+          "tweet_count": 2007
+        },
+        "url": "",
+        "username": "yaoyao_moe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

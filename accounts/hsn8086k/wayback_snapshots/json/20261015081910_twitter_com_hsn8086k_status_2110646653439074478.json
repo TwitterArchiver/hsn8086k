@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1842504398850928640",
+    "conversation_id": "2110598070958543139",
+    "created_at": "2026-10-15T08:19:10.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T09:19:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110646653439074478"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1824428396258234368",
+          "start": 0,
+          "username": "wingsing355236"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110646653439074478",
+    "in_reply_to_user_id": "1824428396258234368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110598070958543139",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wingsing355236 吓哭了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2110598046308552704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUpZvZ3a0AA9Rfc.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1842504398850928640",
+        "conversation_id": "2110598070958543139",
+        "created_at": "2026-10-15T08:19:10.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T09:19:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110646653439074478"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1824428396258234368",
+              "start": 0,
+              "username": "wingsing355236"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110646653439074478",
+        "in_reply_to_user_id": "1824428396258234368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110598070958543139",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wingsing355236 吓哭了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110598046308552704"
+          ]
+        },
+        "author_id": "1824428396258234368",
+        "conversation_id": "2110598070958543139",
+        "created_at": "2026-10-15T05:06:07.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T06:06:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110598070958543139"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pMZgWGk26G",
+              "end": 66,
+              "expanded_url": "https://x.com/wingsing355236/status/2110598070958543139/photo/1",
+              "media_key": "3_2110598046308552704",
+              "start": 43,
+              "url": "https://t.co/pMZgWGk26G"
+            },
+            {
+              "display_url": "x.com/hsn8086k/statu…",
+              "end": 90,
+              "expanded_url": "https://twitter.com/hsn8086k/status/2109981424174657788",
+              "start": 67,
+              "url": "https://t.co/vkFLFlMpls"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110598070958543139",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110598046308552704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109981424174657788",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那確實，但是日立跟西門子說你那套IGBT早就過時了，現在早就用SiC MOSFET了 https://t.co/pMZgWGk26G https://t.co/vkFLFlMpls"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-05T09:57:44.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Japan",
+              "geo": {
+                "coordinates": [
+                  139.75309,
+                  35.68536
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "NullPointerException",
+        "id": "1842504398850928640",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2110646653439074478",
+        "name": "hsn今天吃什么",
+        "pinned_tweet_id": "1896570405504369088",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020950332801785857/WwJ3oHpC_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2434,
+          "following_count": 293,
+          "like_count": 12473,
+          "listed_count": 9,
+          "media_count": 279,
+          "tweet_count": 3084
+        },
+        "url": "",
+        "username": "hsn8086k",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-16T12:50:20.000Z",
+        "description": "Made in Hong Kong，心動心動 目前專注於鐵路／航空／賽馬，个性極電波，剩下的⋯ Maybe I can find the answer in my note......",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "shkp.com/zh-HK",
+                "end": 23,
+                "expanded_url": "https://www.shkp.com/zh-HK",
+                "start": 0,
+                "url": "https://t.co/qiEvdTcl9Q"
+              }
+            ]
+          }
+        },
+        "id": "1824428396258234368",
+        "is_identity_verified": false,
+        "location": "新宇國雙星市星拓區梁家河大道088號祥星中心55樓08室",
+        "most_recent_tweet_id": "2110623687896658106",
+        "name": "Voyage Manbo{Alnilam}(E486)🇨🇳🇹🇼🇭🇰🇲🇴",
+        "pinned_tweet_id": "2012097093511659874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824428396258234368/1755444392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108786296026251264/xhaIstZQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1103,
+          "following_count": 1078,
+          "like_count": 135851,
+          "listed_count": 15,
+          "media_count": 6275,
+          "tweet_count": 20924
+        },
+        "url": "https://t.co/qiEvdTcl9Q",
+        "username": "wingsing355236",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

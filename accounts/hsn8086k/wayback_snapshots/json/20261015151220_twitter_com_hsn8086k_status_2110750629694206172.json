@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1842504398850928640",
+    "conversation_id": "2110750629694206172",
+    "created_at": "2026-10-15T15:12:20.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T16:12:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110750629694206172"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/YunJiu/status/…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/YunJiu/status/2110701145631195282",
+          "start": 33,
+          "url": "https://t.co/vXF535l6Sl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110750629694206172",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110701145631195282",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "聊天时看起来差不多的模型, 在面对复杂长程任务的时候会天差地别. https://t.co/vXF535l6Sl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2110701139243270145",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUq3gM-bgAE8oOL.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1842504398850928640",
+        "conversation_id": "2110750629694206172",
+        "created_at": "2026-10-15T15:12:20.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T16:12:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110750629694206172"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/YunJiu/status/…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/YunJiu/status/2110701145631195282",
+              "start": 33,
+              "url": "https://t.co/vXF535l6Sl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110750629694206172",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110701145631195282",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "聊天时看起来差不多的模型, 在面对复杂长程任务的时候会天差地别. https://t.co/vXF535l6Sl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110701139243270145"
+          ]
+        },
+        "author_id": "1613079089879076864",
+        "conversation_id": "2110701145631195282",
+        "created_at": "2026-10-15T11:55:42.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T12:55:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110701145631195282"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/t5R8MoNAin",
+              "end": 70,
+              "expanded_url": "https://x.com/YunJiu/status/2110701145631195282/photo/1",
+              "media_key": "3_2110701139243270145",
+              "start": 47,
+              "url": "https://t.co/t5R8MoNAin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110701145631195282",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110701139243270145"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 5959,
+          "like_count": 85,
+          "quote_count": 2,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不知道为什么感觉就是有很多人想方设法用Claude🤔这很诡异不是吗，明明其他几家AI也不赖啊 https://t.co/t5R8MoNAin"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-05T09:57:44.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Tokyo, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.69171,
+                  35.6895
+                ],
+                "type": "Point"
+              },
+              "locality": "Tokyo",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": "NullPointerException",
+        "id": "1842504398850928640",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2110750629694206172",
+        "name": "hsn今天吃什么",
+        "pinned_tweet_id": "1896570405504369088",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020950332801785857/WwJ3oHpC_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2434,
+          "following_count": 293,
+          "like_count": 12479,
+          "listed_count": 9,
+          "media_count": 279,
+          "tweet_count": 3086
+        },
+        "url": "",
+        "username": "hsn8086k",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-11T07:43:29.000Z",
+        "description": "yún jiū｜ウンキュウ\n子账号@CldGeo\n音游人｜欢迎私信投稿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 17,
+                "username": "CldGeo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CLDGEO",
+                "end": 23,
+                "expanded_url": "https://t.me/CLDGEO",
+                "start": 0,
+                "url": "https://t.co/zrh7yw0I08"
+              }
+            ]
+          }
+        },
+        "id": "1613079089879076864",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2110716369482494264",
+        "name": "雲鳩",
+        "pinned_tweet_id": "2049199149959221320",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1613079089879076864/1772420117",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004270116045979648/BQ0NrqSv_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 108242,
+          "following_count": 837,
+          "like_count": 38153,
+          "listed_count": 299,
+          "media_count": 21836,
+          "tweet_count": 30827
+        },
+        "url": "https://t.co/zrh7yw0I08",
+        "username": "YunJiu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

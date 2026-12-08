@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1842504398850928640",
+    "conversation_id": "2107180543813283917",
+    "created_at": "2026-10-06T09:49:59.000Z",
+    "display_text_range": [
+      10,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T10:49:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107408016102580409"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1144057372769341440",
+          "start": 0,
+          "username": "AkinoNya"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107408016102580409",
+    "in_reply_to_user_id": "1144057372769341440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107372986508656850",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AkinoNya 那很羡慕了✋😭🤚"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1842504398850928640",
+        "conversation_id": "2107180543813283917",
+        "created_at": "2026-10-06T09:49:59.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T10:49:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107408016102580409"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1144057372769341440",
+              "start": 0,
+              "username": "AkinoNya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107408016102580409",
+        "in_reply_to_user_id": "1144057372769341440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107372986508656850",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AkinoNya 那很羡慕了✋😭🤚"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1144057372769341440",
+        "conversation_id": "2107180543813283917",
+        "created_at": "2026-10-06T07:30:47.000Z",
+        "display_text_range": [
+          10,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T08:30:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107372986508656850"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1842504398850928640",
+              "start": 0,
+              "username": "hsn8086k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107372986508656850",
+        "in_reply_to_user_id": "1842504398850928640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 226,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107180543813283917",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hsn8086k 可能人家不用做打算，家里安排好的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-05T09:57:44.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Tokyo, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.69171,
+                  35.6895
+                ],
+                "type": "Point"
+              },
+              "locality": "Tokyo",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": "NullPointerException",
+        "id": "1842504398850928640",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2107408016102580409",
+        "name": "hsn今天吃什么",
+        "pinned_tweet_id": "1896570405504369088",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020950332801785857/WwJ3oHpC_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2425,
+          "following_count": 292,
+          "like_count": 12386,
+          "listed_count": 9,
+          "media_count": 278,
+          "tweet_count": 3060
+        },
+        "url": "",
+        "username": "hsn8086k",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-06-27T01:38:28.000Z",
+        "description": "计算机科学你把人害惨了。劝人学 EE(Power)/ME，劝人买沪深 300 第 114514 人。\n并非独立开发，Building Termind: https://t.co/6wje2pI3bJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "termind.akinokaede.com",
+                "end": 99,
+                "expanded_url": "https://termind.akinokaede.com",
+                "start": 76,
+                "url": "https://t.co/6wje2pI3bJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "akinokae.de",
+                "end": 23,
+                "expanded_url": "https://akinokae.de",
+                "start": 0,
+                "url": "https://t.co/uNiGTwQcTQ"
+              }
+            ]
+          }
+        },
+        "id": "1144057372769341440",
+        "is_identity_verified": false,
+        "location": "_fw_start + 0x200000",
+        "most_recent_tweet_id": "2107372986508656850",
+        "name": "秋野かえで",
+        "pinned_tweet_id": "2104259846807916923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1144057372769341440/1785952114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085060269676670976/wuTmo_dd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 116,
+          "following_count": 50,
+          "like_count": 97,
+          "listed_count": 1,
+          "media_count": 26,
+          "tweet_count": 652
+        },
+        "url": "https://t.co/uNiGTwQcTQ",
+        "username": "AkinoNya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

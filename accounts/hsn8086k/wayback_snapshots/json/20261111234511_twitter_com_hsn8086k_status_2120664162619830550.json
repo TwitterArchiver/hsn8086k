@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1842504398850928640",
+    "conversation_id": "2120664162619830550",
+    "created_at": "2026-11-11T23:45:11.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T00:45:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120664162619830550"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/so1v3/status/2…",
+          "end": 71,
+          "expanded_url": "https://twitter.com/so1v3/status/2120415675969896729",
+          "start": 48,
+          "url": "https://t.co/68E0Hjjzlp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120664162619830550",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120415675969896729",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我现在需要骂apple输入法, lü要输入lv, 到yü就必须输入yu了, 多兼容一种很费劲吗 https://t.co/68E0Hjjzlp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 979,
+        "media_key": "3_2120412913727148033",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW04T4PbkAEyCmv.jpg",
+        "width": 893
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1842504398850928640",
+        "conversation_id": "2120664162619830550",
+        "created_at": "2026-11-11T23:45:11.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T00:45:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120664162619830550"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/so1v3/status/2…",
+              "end": 71,
+              "expanded_url": "https://twitter.com/so1v3/status/2120415675969896729",
+              "start": 48,
+              "url": "https://t.co/68E0Hjjzlp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120664162619830550",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120415675969896729",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我现在需要骂apple输入法, lü要输入lv, 到yü就必须输入yu了, 多兼容一种很费劲吗 https://t.co/68E0Hjjzlp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120412913727148033"
+          ]
+        },
+        "author_id": "1559060092900614144",
+        "conversation_id": "2120415675969896729",
+        "created_at": "2026-11-11T07:17:47.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T08:17:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120415675969896729"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/spWNFNo5Q3",
+              "end": 151,
+              "expanded_url": "https://x.com/so1v3/status/2120415675969896729/photo/1",
+              "media_key": "3_2120412913727148033",
+              "start": 128,
+              "url": "https://t.co/spWNFNo5Q3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120415675969896729",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120412913727148033"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 59070,
+          "like_count": 360,
+          "quote_count": 6,
+          "reply_count": 70,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "操你妈，什么臭几把AI狗屎都敢拿出来大肆宣传感觉你的开发生涯就跟你的傻逼输入法一样臭不可闻\n你自己用过吗？你打得出来略字吗？只支持lve不兼容lue他妈的在想什么？shift+6打不出来中文省略号？自造词输入两三遍都记不住，记忆功能跟你不存在的妈一样有用 https://t.co/spWNFNo5Q3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-05T09:57:44.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Tokyo, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.69171,
+                  35.6895
+                ],
+                "type": "Point"
+              },
+              "locality": "Tokyo",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": "NullPointerException",
+        "id": "1842504398850928640",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2120664162619830550",
+        "name": "hsn今天吃什么",
+        "pinned_tweet_id": "1896570405504369088",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020950332801785857/WwJ3oHpC_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2431,
+          "following_count": 292,
+          "like_count": 12557,
+          "listed_count": 9,
+          "media_count": 282,
+          "tweet_count": 3104
+        },
+        "url": "",
+        "username": "hsn8086k",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-15T06:11:15.000Z",
+        "description": "Opinions are my own.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mk1.io",
+                "end": 23,
+                "expanded_url": "http://mk1.io",
+                "start": 0,
+                "url": "https://t.co/P9PJ5Im6oB"
+              }
+            ]
+          }
+        },
+        "id": "1559060092900614144",
+        "is_identity_verified": false,
+        "location": "日暮里",
+        "most_recent_tweet_id": "2120613435163689060",
+        "name": "油炸小菜包🥺",
+        "pinned_tweet_id": "1674287300581421057",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1992304201947586560/sDaBlREX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2093,
+          "following_count": 1947,
+          "like_count": 11915,
+          "listed_count": 10,
+          "media_count": 174,
+          "tweet_count": 2295
+        },
+        "url": "https://t.co/P9PJ5Im6oB",
+        "username": "so1v3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

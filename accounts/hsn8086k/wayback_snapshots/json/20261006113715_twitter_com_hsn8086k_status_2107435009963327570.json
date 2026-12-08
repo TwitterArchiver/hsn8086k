@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1842504398850928640",
+    "conversation_id": "2107390418384007478",
+    "created_at": "2026-10-06T11:37:15.000Z",
+    "display_text_range": [
+      16,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T12:37:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107435009963327570"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "779405903305011200",
+          "start": 0,
+          "username": "Nickel_Schwarz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107435009963327570",
+    "in_reply_to_user_id": "779405903305011200",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107419279146815846",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Nickel_Schwarz 那确实不清楚了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1842504398850928640",
+        "conversation_id": "2107390418384007478",
+        "created_at": "2026-10-06T11:37:15.000Z",
+        "display_text_range": [
+          16,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:37:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107435009963327570"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "779405903305011200",
+              "start": 0,
+              "username": "Nickel_Schwarz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107435009963327570",
+        "in_reply_to_user_id": "779405903305011200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107419279146815846",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nickel_Schwarz 那确实不清楚了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "779405903305011200",
+        "conversation_id": "2107390418384007478",
+        "created_at": "2026-10-06T10:34:44.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T11:34:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107419279146815846"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1842504398850928640",
+              "start": 0,
+              "username": "hsn8086k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107419279146815846",
+        "in_reply_to_user_id": "1842504398850928640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107417143990243550",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hsn8086k 代码也加？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-05T09:57:44.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Tokyo, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.69171,
+                  35.6895
+                ],
+                "type": "Point"
+              },
+              "locality": "Tokyo",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": "NullPointerException",
+        "id": "1842504398850928640",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2107435009963327570",
+        "name": "hsn今天吃什么",
+        "pinned_tweet_id": "1896570405504369088",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020950332801785857/WwJ3oHpC_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2426,
+          "following_count": 292,
+          "like_count": 12390,
+          "listed_count": 9,
+          "media_count": 278,
+          "tweet_count": 3065
+        },
+        "url": "",
+        "username": "hsn8086k",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-09-23T19:43:42.000Z",
+        "description": "Old Otaku, Computer Engineering, https://t.co/GT1GCmZgA5 Aviation,turbomachienay,CFD. Thanks for follow. Wer die Zwangsgebühren für ZDF und ARD zustimmt, der ist Hurensohn.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "M.Sc",
+                "end": 56,
+                "expanded_url": "http://M.Sc",
+                "start": 33,
+                "url": "https://t.co/GT1GCmZgA5"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "Rundfunk-frei.de",
+                "end": 23,
+                "expanded_url": "http://Rundfunk-frei.de",
+                "start": 0,
+                "url": "https://t.co/jdGSbgwHiT"
+              }
+            ]
+          }
+        },
+        "id": "779405903305011200",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2107433761524850802",
+        "name": "Nickel",
+        "pinned_tweet_id": "1063516333621559298",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/779405903305011200/1581099247",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1614495857520574464/Hb9U2xcl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1439,
+          "following_count": 470,
+          "like_count": 21814,
+          "listed_count": 15,
+          "media_count": 13696,
+          "tweet_count": 81597
+        },
+        "url": "https://t.co/jdGSbgwHiT",
+        "username": "Nickel_Schwarz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

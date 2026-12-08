@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1842504398850928640",
+    "conversation_id": "2107450402203660657",
+    "created_at": "2026-10-06T12:38:25.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T13:38:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107450402203660657"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ZengwuY/status…",
+          "end": 54,
+          "expanded_url": "https://twitter.com/ZengwuY/status/2107013681414574454",
+          "start": 31,
+          "url": "https://t.co/HzuBCqWnwx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107450402203660657",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107013681414574454",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我选择:\n暴力出奇迹, 打表出省一\nn方过百万, 暴力碾标算 https://t.co/HzuBCqWnwx"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1842504398850928640",
+        "conversation_id": "2107450402203660657",
+        "created_at": "2026-10-06T12:38:25.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T13:38:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107450402203660657"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ZengwuY/status…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/ZengwuY/status/2107013681414574454",
+              "start": 31,
+              "url": "https://t.co/HzuBCqWnwx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107450402203660657",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107013681414574454",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我选择:\n暴力出奇迹, 打表出省一\nn方过百万, 暴力碾标算 https://t.co/HzuBCqWnwx"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942102712902176768",
+        "conversation_id": "2107013681414574454",
+        "created_at": "2026-10-05T07:43:02.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T08:43:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107013681414574454"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107013681414574454",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "现在小孩谁还懂这些古法做题小妙招啊\n\n拉到最后看范围\n数据小直接暴力\n数据大急需优化\n能证明就上贪心\n不能证明先暴搜\n暴搜不过就剪枝\n剪枝超时上DP\nDP爆了压状态\n再不行优化输入\n打表退火加随机\n无序查找哈希表\n有序查找平衡树\n区间求和前缀和\n区间更新线段树\n缩点重建强连通\n连通分量并查集\n有向无环拓扑排\n大数越界高精度\n递归爆栈改迭代\n最长回文马拉车\n有序问题上二分\n最值问题搞个堆"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 307,
+          "impression_count": 32981,
+          "like_count": 497,
+          "quote_count": 8,
+          "reply_count": 21,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "现在小孩谁还懂这些古法做题小妙招啊\n\n拉到最后看范围\n数据小直接暴力\n数据大急需优化\n能证明就上贪心\n不能证明先暴搜\n暴搜不过就剪枝\n剪枝超时上DP\nDP爆了压状态\n再不行优化输入\n打表退火加随机\n无序查找哈希表\n有序查找平衡树\n区间求和前缀和\n区间更新线段树\n缩点重建强连通\n连通分量并查集"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-05T09:57:44.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Tokyo, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.69171,
+                  35.6895
+                ],
+                "type": "Point"
+              },
+              "locality": "Tokyo",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": "NullPointerException",
+        "id": "1842504398850928640",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2107450402203660657",
+        "name": "hsn今天吃什么",
+        "pinned_tweet_id": "1896570405504369088",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020950332801785857/WwJ3oHpC_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2427,
+          "following_count": 292,
+          "like_count": 12396,
+          "listed_count": 9,
+          "media_count": 278,
+          "tweet_count": 3068
+        },
+        "url": "",
+        "username": "hsn8086k",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-07T06:05:56.000Z",
+        "description": "AI Builder & Harness Engineer\nEx-@BytedanceTalk Seed\nEx-@Huawei 2012Lab\n世界上最后一代古法编程传承人",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 33,
+                "username": "BytedanceTalk"
+              },
+              {
+                "end": 63,
+                "start": 56,
+                "username": "Huawei"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yueonline.com",
+                "end": 23,
+                "expanded_url": "https://yueonline.com/",
+                "start": 0,
+                "url": "https://t.co/Vk1rgNw7MD"
+              }
+            ]
+          }
+        },
+        "id": "1942102712902176768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107421366970691917",
+        "name": "Yue 岳增五",
+        "pinned_tweet_id": "2100563707801833678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942102712902176768/1782373370",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098700520139653120/CIZqqZD2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3980,
+          "following_count": 3862,
+          "like_count": 8572,
+          "listed_count": 3,
+          "media_count": 159,
+          "tweet_count": 4110
+        },
+        "url": "https://t.co/Vk1rgNw7MD",
+        "username": "ZengwuY",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

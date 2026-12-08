@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1842504398850928640",
+    "conversation_id": "2120664162619830550",
+    "created_at": "2026-11-12T08:13:17.000Z",
+    "display_text_range": [
+      12,
+      120
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T09:13:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120792031161459018"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1220374175728095232",
+          "start": 0,
+          "username": "yaoyao_moe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120792031161459018",
+    "in_reply_to_user_id": "1220374175728095232",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120790573972156903",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yaoyao_moe 重要的是需要知道, 说服是因为更多人说shuo所以才改了, 这些东西是为了人交流而生而不是为了理论.\n或者骰子南方读shaizi北方读touzi, 这两种读法都该被兼容.\n回到上边, 就像模糊音一样, v也该被兼容."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1842504398850928640",
+        "conversation_id": "2120664162619830550",
+        "created_at": "2026-11-12T08:13:17.000Z",
+        "display_text_range": [
+          12,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:13:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120792031161459018"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1220374175728095232",
+              "start": 0,
+              "username": "yaoyao_moe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120792031161459018",
+        "in_reply_to_user_id": "1220374175728095232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120790573972156903",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yaoyao_moe 重要的是需要知道, 说服是因为更多人说shuo所以才改了, 这些东西是为了人交流而生而不是为了理论.\n或者骰子南方读shaizi北方读touzi, 这两种读法都该被兼容.\n回到上边, 就像模糊音一样, v也该被兼容."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1220374175728095232",
+        "conversation_id": "2120664162619830550",
+        "created_at": "2026-11-12T08:07:29.000Z",
+        "display_text_range": [
+          10,
+          204
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:07:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120790573972156903"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1842504398850928640",
+              "start": 0,
+              "username": "hsn8086k"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "zhihu.com/question/20974…",
+              "end": 79,
+              "expanded_url": "https://www.zhihu.com/question/20974959",
+              "start": 56,
+              "unwound_url": "https://www.zhihu.com/question/20974959",
+              "url": "https://t.co/gwgMXYhcUF"
+            },
+            {
+              "display_url": "zh.wikisource.org/wiki/%E6%99%AE…",
+              "end": 119,
+              "expanded_url": "https://zh.wikisource.org/wiki/%E6%99%AE%E9%80%9A%E8%AF%9D%E5%BC%82%E8%AF%BB%E8%AF%8D%E5%AE%A1%E9%9F%B3%E8%A1%A8%EF%BC%88%E4%BF%AE%E8%AE%A2%E7%A8%BF%EF%BC%89",
+              "start": 96,
+              "status": 200,
+              "title": "普通话异读词审音表（修订稿） - 维基文库，自由的图书馆",
+              "unwound_url": "https://zh.wikisource.org/wiki/%E6%99%AE%E9%80%9A%E8%AF%9D%E5%BC%82%E8%AF%BB%E8%AF%8D%E5%AE%A1%E9%9F%B3%E8%A1%A8%EF%BC%88%E4%BF%AE%E8%AE%A2%E7%A8%BF%EF%BC%89",
+              "url": "https://t.co/tKBpyISqRb"
+            },
+            {
+              "description": "字詞:說服,注音:ㄕㄨㄟˋ　ㄈㄨˊ,釋義:以言詞遊說，使人悅納。如：「他終於說服眾人支持這項政策。」",
+              "display_url": "dict.revised.moe.edu.tw/dictView.jsp?I…",
+              "end": 156,
+              "expanded_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=134606",
+              "start": 133,
+              "status": 200,
+              "title": "< 說服 : ㄕㄨㄟˋ ㄈㄨˊ >辭典檢視 - 教育部《重編國語辭典修訂本》2021",
+              "unwound_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=134606",
+              "url": "https://t.co/YBuwgEXRYp"
+            },
+            {
+              "display_url": "zh.wiktionary.org/wiki/%E8%AA%AA…",
+              "end": 180,
+              "expanded_url": "https://zh.wiktionary.org/wiki/%E8%AA%AA%E6%9C%8D",
+              "start": 157,
+              "status": 200,
+              "title": "說服 - 维基词典，自由的多语言词典",
+              "unwound_url": "https://zh.wiktionary.org/wiki/%E8%AA%AA%E6%9C%8D",
+              "url": "https://t.co/uhkaXQrY4D"
+            },
+            {
+              "description": "     「說服」一詞有三種讀法     今「說服」一詞指「說之使服」，最早音「ㄕㄨㄛ　ㄈㄨˊshuōfú」；後來傳播學的術語指「企圖改變他人的傳播行為」，被定音作「ㄕㄨㄟˋ　ㄈㄨˊshuì fú」。...",
+              "display_url": "blog.udn.com/jangjnan/16748…",
+              "end": 204,
+              "expanded_url": "https://blog.udn.com/jangjnan/167483714",
+              "images": [
+                {
+                  "height": 292,
+                  "url": "https://pbs.twimg.com/news_img/2120790578631995392/hKqSrdve?format=jpg&name=orig",
+                  "width": 470
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2120790578631995392/hKqSrdve?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 181,
+              "status": 200,
+              "title": "「說服」一詞有三種讀法 - jangjnan 的部落格 - udn部落格",
+              "unwound_url": "https://blog.udn.com/jangjnan/167483714",
+              "url": "https://t.co/a4jn9LYvWb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120790573972156903",
+        "in_reply_to_user_id": "1842504398850928640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120786730131607679",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hsn8086k 不一定（虽然我当年学的也是 shui）但是内地拼音大部分理论上应该是按照 shuo  参考\nhttps://t.co/gwgMXYhcUF\n《普通话异读词审音表（修订稿）》https://t.co/tKBpyISqRb \n《重編國語辭典修訂本》 https://t.co/YBuwgEXRYp\nhttps://t.co/uhkaXQrY4D\nhttps://t.co/a4jn9LYvWb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-05T09:57:44.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Tokyo, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.69171,
+                  35.6895
+                ],
+                "type": "Point"
+              },
+              "locality": "Tokyo",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": "NullPointerException",
+        "id": "1842504398850928640",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2120792031161459018",
+        "name": "hsn今天吃什么",
+        "pinned_tweet_id": "1896570405504369088",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020950332801785857/WwJ3oHpC_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2431,
+          "following_count": 293,
+          "like_count": 12561,
+          "listed_count": 9,
+          "media_count": 282,
+          "tweet_count": 3107
+        },
+        "url": "",
+        "username": "hsn8086k",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-23T15:54:19.000Z",
+        "description": "奇怪的人类你在看什么？ / 我不正常，你害怕点！\n인간아, 뭘 보고있어? / 나 좀 이상해. 무서워해!\nHey, homo sapiens… what are you looking for? / Be scared, I’m weird.",
+        "id": "1220374175728095232",
+        "is_identity_verified": false,
+        "location": "NGC6357",
+        "most_recent_tweet_id": "2120790573972156903",
+        "name": "yaoyao",
+        "pinned_tweet_id": "2062128443970777440",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1796393602387714048/Q9ECPBMx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 825,
+          "like_count": 5117,
+          "listed_count": 0,
+          "media_count": 267,
+          "tweet_count": 2006
+        },
+        "url": "",
+        "username": "yaoyao_moe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
